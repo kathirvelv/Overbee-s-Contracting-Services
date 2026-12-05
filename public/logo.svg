@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Overbee's Contracting Services Logo">
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="#1B365D" />
+  <rect x="5" y="5" width="54" height="54" rx="7" stroke="#D97706" stroke-width="2" stroke-opacity="0.85" />
+  <!-- Topographical grade chevron & earthwork contour -->
+  <path d="M14 42L24 22H33L23 42H14Z" fill="#FFFFFF" />
+  <path d="M27 42L37 22H46L36 42H27Z" fill="#D97706" />
+  <!-- Heavy foundation baseline -->
+  <rect x="13" y="45" width="38" height="4" rx="1.5" fill="#D97706" />
+  <!-- Precision survey reticle dot -->
+  <circle cx="48" cy="18" r="3" fill="#D97706" />
+</svg>
